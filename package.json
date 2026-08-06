@@ -1,6 +1,6 @@
 {
 	"name": "ob2qualkard",
-	"version": "0.2.0",
+	"version": "0.2.1",
 	"description": "Push a note's flashcard blocks to a QualKard spaced-repetition board on Kanboard.",
 	"author": "Ruben Carlo Benante <rcb@beco.cc>",
 	"main": "main.js",

@@ -1,7 +1,7 @@
 {
 	"id": "ob2qualkard",
 	"name": "Obsidian to QualKard",
-	"version": "0.2.0",
+	"version": "0.2.1",
 	"minAppVersion": "1.0.0",
 	"description": "Push a note's flashcard blocks to a QualKard spaced-repetition board on Kanboard.",
 	"author": "Ruben Carlo Benante",

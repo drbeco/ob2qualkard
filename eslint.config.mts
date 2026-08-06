@@ -30,7 +30,7 @@ export default defineConfig(
 		'esbuild.config.mjs',
 		'version-bump.mjs',
 		'versions.json',
-		'main.js',
+		'build/**',
 		'package.json',
 		'package-lock.json',
 		'tsconfig.json',
