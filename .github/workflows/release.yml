@@ -19,7 +19,7 @@
 # *  rcb@beco.cc                                                           *
 # **************************************************************************
 
-name: Release Zettelclean
+name: Release ob2qualkard
 
 on:
     push:
@@ -71,6 +71,6 @@ jobs:
                   tag="${GITHUB_REF#refs/tags/}"
 
                   gh release create "$tag" \
-                    --title="Zettelclean $tag" \
+                    --title="ob2qualkard $tag" \
                     --draft \
                     main.js manifest.json ${{ steps.styles.outputs.exists == 'true' && 'styles.css' || '' }}

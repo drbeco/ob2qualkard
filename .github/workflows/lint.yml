@@ -19,7 +19,7 @@
 # *  rcb@beco.cc                                                           *
 # **************************************************************************
 
-name: Zettelclean CI
+name: ob2qualkard CI
 
 on:
     push:

@@ -51,4 +51,13 @@ export default defineConfig(
 		},
 	},
 	...obsidianmd.configs.recommended,
+	{
+		rules: {
+			// QualKard and Kanboard are product names, not sentence-case slips.
+			'obsidianmd/ui/sentence-case': [
+				'warn',
+				{ brands: ['QualKard', 'Kanboard'] },
+			],
+		},
+	},
 );

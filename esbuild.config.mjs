@@ -24,7 +24,7 @@ import process from 'process';
 import { builtinModules } from 'node:module';
 
 const banner = `/*
- * zettelclean - keep a Zettelkasten filename's slug in sync with the note's H1.
+ * ob2qualkard - push Obsidian notes as flashcards to a QualKard (Kanboard) board.
  * Copyright (C) 2026 Ruben Carlo Benante (Dr. Beco) <rcb@beco.cc>
  * Licensed under the GNU General Public License v3.0 or later.
  * See https://www.gnu.org/licenses/ and the LICENSE file.
